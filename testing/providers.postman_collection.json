@@ -1,0 +1,27 @@
+{
+  "info": {
+    "name": "LocalList",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List service providers",
+      "request": {
+        "method": "GET",
+        "url": "http://127.0.0.1:3000/api/providers"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200', () => pm.response.to.have.status(200))",
+              "pm.test('Returns 10 providers', () => pm.expect(pm.response.json()).to.be.an('array').with.lengthOf(10))"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

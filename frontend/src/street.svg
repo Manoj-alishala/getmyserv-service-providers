@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 235">
+  <circle cx="298" cy="120" r="94" fill="#ffce78"/>
+  <path fill="#34776a" d="M0 235Q84 101 241 182T460 98V235Z"/>
+  <path fill="#83c6ad" d="M150 235V112L224 48L302 112V235Z"/>
+  <path fill="#e6f3df" d="M231 235V140L309 75L393 140V235Z"/>
+  <path fill="#f5ab76" d="M75 235V164L138 110L202 164V235Z"/>
+  <g fill="none" stroke="#153d3c" stroke-width="10" stroke-linejoin="round">
+    <path d="M139 119L224 45L275 91M221 147L309 72L403 148M62 173L138 108L215 173"/>
+  </g>
+  <path fill="#236258" d="M113 235V181H156V235M281 235V160H324V235M193 100H222V132H193M341 160H371V194H341"/>
+  <path fill="#fff0be" d="M122 191H147V206H122M291 171H314V198H291"/>
+  <g fill="#5da78b"><ellipse cx="49" cy="173" rx="24" ry="53"/><ellipse cx="420" cy="151" rx="30" ry="73"/></g>
+  <path stroke="#194d44" stroke-width="5" d="M49 164V235M420 135V235"/>
+  <path fill="#329478" d="M4 235Q19 184 64 211Q86 177 110 235M342 235Q349 194 388 210Q418 171 460 191V235"/>
+  <path stroke="#abe0c7" fill="none" stroke-width="3" d="M65 70q12-3 17 7q4-10 16-9M106 41q9-2 14 6q4-9 14-7"/>
+</svg>

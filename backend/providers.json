@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Kumar",
+    "category": "Plumbing",
+    "city": "Hyderabad",
+    "service": "Tap repairs and pipe fittings",
+    "price": 350,
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Sneha Reddy",
+    "category": "Cleaning",
+    "city": "Warangal",
+    "service": "Kitchen and bathroom deep cleaning",
+    "price": 650,
+    "rating": 4.9
+  },
+  {
+    "id": 3,
+    "name": "Arjun Rao",
+    "category": "Electrical",
+    "city": "Bengaluru",
+    "service": "Fan installation and switch repairs",
+    "price": 300,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Kiran Naik",
+    "category": "Carpentry",
+    "city": "Hyderabad",
+    "service": "Door hinges and furniture repairs",
+    "price": 400,
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "name": "Nisha Patel",
+    "category": "Painting",
+    "city": "Pune",
+    "service": "Interior walls and touch-ups",
+    "price": 900,
+    "rating": 4.8
+  },
+  {
+    "id": 6,
+    "name": "Sameer Ali",
+    "category": "Electrical",
+    "city": "Warangal",
+    "service": "Wiring and light installation",
+    "price": 250,
+    "rating": 4.9
+  },
+  {
+    "id": 7,
+    "name": "Deepak Raj",
+    "category": "Painting",
+    "city": "Hyderabad",
+    "service": "Exterior walls and waterproofing",
+    "price": 1200,
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "name": "Anjali Das",
+    "category": "Cleaning",
+    "city": "Bengaluru",
+    "service": "Sofa and carpet cleaning",
+    "price": 500,
+    "rating": 4.6
+  },
+  {
+    "id": 9,
+    "name": "Vijay Babu",
+    "category": "Plumbing",
+    "city": "Pune",
+    "service": "Drain cleaning and leak repairs",
+    "price": 450,
+    "rating": 4.9
+  },
+  {
+    "id": 10,
+    "name": "Manoj Aelishala",
+    "category": "Carpentry",
+    "city": "Warangal",
+    "service": "Shelves and cabinet installation",
+    "price": 550,
+    "rating": 4.8
+  }
+]
